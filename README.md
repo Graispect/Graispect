@@ -29,7 +29,7 @@ every frame processed through my own pipeline.
 
 ---
 
-### **to n from mk** (by graispect)
+### **dear mk** (by graispect)
 a letter-writing experience.
 
 you answer cryptically.  
