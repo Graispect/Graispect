@@ -46,6 +46,15 @@ designed, written, and engineered end-to-end.
 
 ---
 
+### **mrkd** (by graispect)
+a life-mapping app.
+mark your beens.
+mark your gots.
+mark your wills.
+mark your wants.
+
+---
+
 ### **what i make**
 - minimal interfaces  
 - glitch aesthetics  
@@ -61,6 +70,7 @@ designed, written, and engineered end-to-end.
 https://apps.apple.com/us/app/graispect/id6754794501  
 https://apps.apple.com/us/app/mks-cams/id6755384547
 https://apps.apple.com/us/app/dear-mk/id6758055673
+https://apps.apple.com/us/app/mrkd/id6785252342
 
 **website**  
 https://graispect.com  
