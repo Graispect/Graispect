@@ -9,8 +9,7 @@ retro aura. (the internet looked better before i existed.)
 
 **ios developer · product designer · software engineer (qa)**  
 five apps live on the app store, designed, built and shipped solo.  
-by day: qa on stc's telecom core systems (crm & rbm).  
-open to ios / product design roles → **[graispect.com/portfolio](https://graispect.com/portfolio/)**
+
 
 ---
 
