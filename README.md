@@ -1,11 +1,11 @@
-## maha (mk) (((also known as graispect)))
+## mk (graispect)
 
 i saw a post once that said *“create what you wish existed.”*  
 i did. and i never looked back.
 
 i build personal, privacy-minded apps with my own icons, my own filters,  
-my own rules. all lowercase. pure black backgrounds. vt323 on purpose.  
-retro aura. (the internet looked better before i existed.)
+my own rules. all lowercase. retro aura. 
+(the internet looked better before i existed.)
 
 **ios developer · product designer · software engineer (qa)**  
 five apps live on the app store, designed, built and shipped solo.  
